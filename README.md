@@ -65,7 +65,7 @@ docker compose up -d
 ```
 
 Wait until `docker compose ps` shows all three services as **healthy** (about a minute the first time).
-The database tables are created automatically. Then open **http://localhost:8501**.
+The database tables are created automatically. Then open **http://127.0.0.1:8501**.
 
 ### 5. First launch in the browser
 
