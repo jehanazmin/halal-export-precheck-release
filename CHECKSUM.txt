@@ -1,0 +1,11 @@
+SHA-256 of every file in this folder (Halal Export Pre-Check Assistant 1.0.0)
+Check one:  Get-FileHash <file> -Algorithm SHA256
+
+98094bef28315ed0f0ccc0c6d3fff3b4ecfd59adc97c38c422149693b0383204  .env.example
+80b815763800c5afbc667d9e58af702efb6d8f84637b472f61e01e1af1ec02c6  cosign.pub
+a90d7dc7f200b55c9fa2e63793023b0a183cc798eef223be9474bfd5e3842025  docker-compose.yml
+c7545d0a508c01c7f5b2d62caed412e88c55b638c64aa2a996a8b3308b603290  docker-compose.yml.bundle
+8cc383c0a5794aea1099876b7cd55f1af978a86eb16544bef8e8988f35c31aa7  EULA.txt
+b914000437c4016f2e64e1872c0b84a00291b61501e1c812c64e29294ca1add2  halal-precheck-images.tar.gz
+8d129f3207d7ad83ff271e55efd7579686e4dbe484c02185c12126ddd991e35e  halal-precheck-images.tar.gz.bundle
+333f7285fdc77c2bd7ec4d35ea113856f057274d1eb668cab80973be915d6dad  README.txt

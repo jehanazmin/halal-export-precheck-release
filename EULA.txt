@@ -1,0 +1,27 @@
+END-USER LICENSE AGREEMENT (EULA)
+
+This End-User License Agreement ("Agreement") is a legal agreement between you ("User") and Jehan Azmin ("Developer") for the software product "Halal Export Pre-Check Assistant" ("Software"), including any associated files, media, and documentation.
+
+1. Grant of License
+The Developer grants the User a limited, non-exclusive, non-transferable, royalty-free license to install and use the Software for personal, educational, or evaluation purposes, free of charge.
+
+2. Restrictions
+The User shall NOT:
+- Modify, reverse-engineer, decompile, or disassemble the Software, except to the extent such restriction is prohibited by applicable law;
+- Redistribute, sublicense, rent, lease, or sell the Software or any derivative of it;
+- Remove or alter any copyright, trademark, or other proprietary notices contained in the Software;
+- Circumvent, disable, or interfere with any integrity-verification, security, or license-validation feature of the Software.
+
+3. Ownership
+The Software is licensed, not sold. The Developer retains all right, title, and interest in and to the Software, including all intellectual property rights. This Agreement does not grant the User any rights to the Software's source code.
+
+4. No Warranty
+The Software is provided "AS IS" without warranty of any kind, express or implied, including but not limited to fitness for a particular purpose. This Software was developed as an academic capstone project and is not intended for production or commercial use.
+
+5. Termination
+This license is effective until terminated. It will terminate automatically without notice if the User fails to comply with any term of this Agreement. Upon termination, the User must cease all use of the Software and destroy all copies.
+
+6. Governing Law
+This Agreement shall be governed by the laws of Malaysia, without regard to its conflict of law provisions.
+
+(c) 2026 Jehan Azmin. All rights reserved.
